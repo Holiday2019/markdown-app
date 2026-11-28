@@ -33,15 +33,15 @@ jobs:
       - name: Flutter pub get
         run: flutter pub get
 
-      - name: Build release APK (universal)
-        run: flutter build apk --release
+      - name: Build release APK (arm64 only)
+        run: flutter build apk --release --target-platform android-arm64
 
       - name: Rename APK
-        run: cp build/app/outputs/flutter-apk/app-release.apk build/app/outputs/flutter-apk/Markdown-universal.apk
+        run: cp build/app/outputs/flutter-apk/app-release.apk build/app/outputs/flutter-apk/Markdown-arm64.apk
 
       - name: Upload APK
         uses: actions/upload-artifact@v4
         with:
-          name: Markdown-APK
-          path: build/app/outputs/flutter-apk/Markdown-universal.apk
+          name: Markdown-APK-arm64
+          path: build/app/outputs/flutter-apk/Markdown-arm64.apk
           if-no-files-found: error
