@@ -5,21 +5,23 @@
 </p>
 <p align="center">
   <b>专注写作体验的 Markdown 编辑器</b><br>
-  渲染即改 · 目录与搜索 · 版本历史 · 本地文件管理 · 同步与导出
+  阅读模式 · 渲染即改 · 目录与搜索 · 版本历史 · 本地文件管理 · 导出
 </p>
 
+> **关于本项目**：本项目基于原作者 [@jiuxina](https://github.com/jiuxina) 的开源作品 [汐 · Markdown Editor（ushio-md）](https://github.com/jiuxina/ushio-md) 创作，在此衷心感谢原作者的贡献。本项目并非独立原创，而是在原作基础上的手机阅读向衍生版本；与原作的主要差异见下方「与原作的关系与差异」。
+
 <p align="center">
-  <a href="https://github.com/jiuxina/ushio-md/releases">
-    <img src="https://img.shields.io/github/downloads/jiuxina/ushio-md/total?style=social" alt="GitHub Downloads">
+  <a href="https://github.com/Holiday2019/markdown-app">
+    <img src="https://img.shields.io/github/downloads/Holiday2019/markdown-app/total?style=social" alt="GitHub Downloads">
   </a>
-  <a href="https://github.com/jiuxina/ushio-md/stargazers">
-    <img src="https://img.shields.io/github/stars/jiuxina/ushio-md?style=social" alt="GitHub stars">
+  <a href="https://github.com/Holiday2019/markdown-app/stargazers">
+    <img src="https://img.shields.io/github/stars/Holiday2019/markdown-app?style=social" alt="GitHub stars">
   </a>
-  <a href="https://github.com/jiuxina/ushio-md/network/members">
-    <img src="https://img.shields.io/github/forks/jiuxina/ushio-md?style=social" alt="GitHub forks">
+  <a href="https://github.com/Holiday2019/markdown-app/network/members">
+    <img src="https://img.shields.io/github/forks/Holiday2019/markdown-app?style=social" alt="GitHub forks">
   </a>
-  <a href="https://github.com/jiuxina/ushio-md/blob/main/LICENSE">
-    <img src="https://img.shields.io/github/license/jiuxina/ushio-md" alt="GitHub license">
+  <a href="https://github.com/Holiday2019/markdown-app/blob/main/LICENSE">
+    <img src="https://img.shields.io/github/license/Holiday2019/markdown-app" alt="GitHub license">
   </a>
   <a href="https://www.android.com">
     <img src="https://img.shields.io/badge/platform-Android-brightgreen" alt="Platform Android">
@@ -28,6 +30,7 @@
 
 ## 目录
 
+- [与原作的关系与差异](#与原作的关系与差异)
 - [为什么选择 Markdown](#为什么选择-markdown)
 - [核心功能](#核心功能)
 - [截图展示](#截图展示)
@@ -40,6 +43,19 @@
 - [版本计划](#版本计划)
 - [开源协议](#开源协议)
 - [赞助支持](#赞助支持)
+
+## 与原作的关系与差异
+
+本项目是原作者 [@jiuxina](https://github.com/jiuxina) 的作品 [汐 · Markdown Editor（ushio-md）](https://github.com/jiuxina/ushio-md) 的衍生版本。原作提供了完整的编辑器内核、界面与功能基础，本项目的所有改动都建立在原作者的工作之上，特此致谢。
+
+相对原作，本项目主要做了以下调整：
+
+- **定位更偏手机端阅读**：新增默认进入的「阅读」模式（只读），编辑作为偶尔需要的能力保留在单独的按钮中，随时可以切回。
+- **体积更精简**：只提供 arm64 单架构 APK（约 26 MB，原作通用包约 68 MB）；关闭了更新检查，移除了云同步相关的依赖与代码。
+- **增加阅读相关功能**：三态模式切换（阅读 / 渲染编辑 / 源码编辑）、表格单元格自动换行与列宽自适应，避免手机上出现横向滑动；阅读模式关闭编辑态的实时同步，减少含图文档的卡顿。
+- **去掉云同步功能**：移除了 WebDAV / FTP 等云备份入口、设置与依赖；文件继续保存在你指定的本地目录，导出 PDF / 长图 / ZIP 等能力保留。
+
+如果你需要云同步或原作的完整编辑体验，欢迎使用 [原作项目](https://github.com/jiuxina/ushio-md)；也欢迎去原作仓库点个 Star 支持原作者。
 
 ## 为什么选择 Markdown
 
@@ -108,11 +124,9 @@
 
 ### Android
 
-1. 前往 [Releases](https://github.com/jiuxina/ushio-md/releases) 按设备架构选择 APK：
-   - `arm64-v8a`：近几年的绝大多数手机与平板
-   - `armeabi-v7a`：较老的 32 位 ARM 设备
-   - `x86_64`：模拟器与部分 x86 平板
-   - `universal`：不确定架构时选它（体积更大）
+1. 前往本项目的 [GitHub Actions 构建产物](https://github.com/Holiday2019/markdown-app/actions) 下载 APK（在最新成功的 `Build Markdown APK (simple)` 工作流中，产物名为 `Markdown-APK-arm64`）。当前提供：
+   - `arm64-v8a`：近几年的绝大多数手机与平板（约 26 MB）
+   - 原作仓库提供其他架构的 APK，需要 `armeabi-v7a` / `x86_64` / `universal` 版本请前往 [原作 Releases](https://github.com/jiuxina/ushio-md/releases)。
 2. 安装后按引导页授予文件访问权限。
 3. 首次启动会预热编辑器内核，稍等片刻即可流畅打开文档；建议先在 设置 → 存储 中确认工作区位置。
 
@@ -205,9 +219,9 @@ build_debug.bat
 
 ## 反馈与支持
 
-欢迎通过 [Issues](https://github.com/jiuxina/ushio-md/issues) 提交问题和建议。
+本项目的问题和建议欢迎通过 [Issues](https://github.com/Holiday2019/markdown-app/issues) 提交。
 
-如果这个项目对你有帮助，也欢迎点个 Star 支持一下。
+如果你喜欢这个项目，也欢迎点个 Star；原作仓库同样值得支持，感谢 [@jiuxina](https://github.com/jiuxina) 的开源贡献。
 
 ## 版本计划
 
@@ -217,11 +231,13 @@ build_debug.bat
 
 ## 开源协议
 
-[MIT License](https://github.com/jiuxina/ushio-md/blob/main/LICENSE)
+本项目沿用原作的 [MIT License](LICENSE)，版权归原作者所有。
 
 ------
 
 <div align="center">
+
+下图为**原作项目** [汐 · Markdown Editor（ushio-md）](https://github.com/jiuxina/ushio-md) 的 Star 历史，在此向原作者及其社区致敬：
 
 [![Star History Chart](https://api.star-history.com/svg?repos=jiuxina/ushio-md&type=Date)](https://star-history.com/#jiuxina/ushio-md&Date)
 
@@ -229,4 +245,4 @@ build_debug.bat
 
 ## 赞助支持
 
-如果这个项目对你有帮助，欢迎通过 [爱发电](https://ifdian.net/a/jiuxina) 赞助支持我。
+本项目为基于原作的衍生版本，如需赞助，欢迎支持原作者 [@jiuxina](https://github.com/jiuxina) 的 [爱发电页面](https://ifdian.net/a/jiuxina)——原作是本项目的基础，感谢他的持续贡献。
