@@ -40,7 +40,7 @@ import 'editor/components/version_history_sheet.dart';
 import 'editor/components/diff_view_overlay.dart';
 import '../widgets/app_modal.dart';
 
-enum EditorMode { edit, preview }
+enum EditorMode { reading, preview, edit }
 
 class EditorScreen extends StatefulWidget {
   final String filePath;
@@ -116,7 +116,8 @@ class _EditorScreenState extends State<EditorScreen>
   late TextEditingController _inlineEditController;
   late FocusNode _inlineEditFocusNode;
 
-  EditorMode _mode = EditorMode.preview;
+  /// 默认进入只读阅读模式：手机端以阅读为主，编辑按需切入。
+  EditorMode _mode = EditorMode.reading;
 
   /// 编辑态下冻结给预览 WebView 的 markdown。
   ///
@@ -219,7 +220,7 @@ class _EditorScreenState extends State<EditorScreen>
     });
   }
 
-  /// 回到预览态：预览重新跟随文本，差异由 WebView 的 didUpdateWidget 增量下发。
+  /// 回到渲染编辑态：预览重新跟随文本，差异由 WebView 的 didUpdateWidget 增量下发。
   void _enterPreviewMode() {
     setState(() {
       _mode = EditorMode.preview;
@@ -227,6 +228,49 @@ class _EditorScreenState extends State<EditorScreen>
       _previewCanUndo = false;
       _previewCanRedo = false;
     });
+  }
+
+  /// 进入只读阅读态：先冲刷待保存内容，再切模式，避免丢失编辑。
+  Future<void> _enterReadingMode() async {
+    if (!await _tryFlushPendingEditorChanges()) return;
+    if (!mounted) return;
+    unawaited(_previewWebViewController.execCmd('blur_editor'));
+    unawaited(_previewWebViewController.clearFocus());
+    setState(() {
+      _mode = EditorMode.reading;
+      _isMilkdownEditorFocused = false;
+      _previewCanUndo = false;
+      _previewCanRedo = false;
+    });
+  }
+
+  EditorViewMode get _headerMode => switch (_mode) {
+    EditorMode.reading => EditorViewMode.reading,
+    EditorMode.preview => EditorViewMode.preview,
+    EditorMode.edit => EditorViewMode.source,
+  };
+
+  /// 顶部三态按钮回调：同态点击不做事，避免无谓重载 WebView。
+  Future<void> _onHeaderModeSelected(EditorViewMode viewMode) async {
+    final target = switch (viewMode) {
+      EditorViewMode.reading => EditorMode.reading,
+      EditorViewMode.preview => EditorMode.preview,
+      EditorViewMode.source => EditorMode.edit,
+    };
+    await _onModeSelected(target);
+  }
+
+  /// 顶部三态按钮回调：同态点击不做事，避免无谓重载 WebView。
+  Future<void> _onModeSelected(EditorMode mode) async {
+    if (mode == _mode) return;
+    switch (mode) {
+      case EditorMode.reading:
+        await _enterReadingMode();
+      case EditorMode.preview:
+        _enterPreviewMode();
+      case EditorMode.edit:
+        await _enterEditMode();
+    }
   }
 
   /// Handle user interaction - hide buttons and schedule show
@@ -2166,7 +2210,7 @@ class _EditorScreenState extends State<EditorScreen>
       initialMarkdown: _mode == EditorMode.edit
           ? _webViewMarkdownInEdit
           : _textController.text,
-      readOnly: false,
+      readOnly: _mode == EditorMode.reading,
       fontSize: settings.fontSize,
       lineHeight: settings.lineHeight,
       letterSpacing: settings.letterSpacing,
@@ -2651,10 +2695,8 @@ class _EditorScreenState extends State<EditorScreen>
                     if (await _onWillPop() && mounted) _leaveEditor();
                   },
                   onSave: _saveFile,
-                  isSourceMode: _mode == EditorMode.edit,
-                  onToggleMode: _mode == EditorMode.edit
-                      ? _enterPreviewMode
-                      : _enterEditMode,
+                  editorMode: _headerMode,
+                  onModeSelected: _onHeaderModeSelected,
                   onMore: _showMoreMenu,
                 ),
               ),
@@ -2744,7 +2786,7 @@ class _EditorScreenState extends State<EditorScreen>
       fit: StackFit.expand,
       children: [
         Offstage(
-          offstage: _mode != EditorMode.preview,
+          offstage: _mode == EditorMode.edit,
           child: panel(child: _buildInlineEditablePreview(settings)),
         ),
         Offstage(
@@ -2847,6 +2889,7 @@ class _EditorScreenState extends State<EditorScreen>
       case EditorMode.edit:
         return const SizedBox.shrink();
       case EditorMode.preview:
+      case EditorMode.reading:
         if (_editingBlockIndex != null) return const SizedBox.shrink();
         // 悬浮按钮列固定放在底部工具栏上方，避免遮挡“标题 1/标题 2”。
         final previewBottom = safeBottom + 56.0 + 16.0;

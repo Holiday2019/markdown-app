@@ -971,6 +971,9 @@
   "missingFileItem": "The item or destination folder does not exist",
   "switchToSource": "Switch to source editing",
   "switchToPreview": "Switch to rendered editing",
+  "modeReading": "Read (view only)",
+  "modeRendered": "Rendered editing",
+  "modeSource": "Source editing",
   "fontDownloadFailed": "Failed to download \"{fontName}\". Please check your network.",
   "@fontDownloadFailed": {
     "description": "Font download failed message",

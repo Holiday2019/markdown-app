@@ -2120,6 +2120,24 @@ abstract class AppLocalizations {
   /// **'切换到渲染编辑'**
   String get switchToPreview;
 
+  /// No description provided for @modeReading.
+  ///
+  /// In zh, this message translates to:
+  /// **'阅读（只读）'**
+  String get modeReading;
+
+  /// No description provided for @modeRendered.
+  ///
+  /// In zh, this message translates to:
+  /// **'渲染编辑'**
+  String get modeRendered;
+
+  /// No description provided for @modeSource.
+  ///
+  /// In zh, this message translates to:
+  /// **'源码编辑'**
+  String get modeSource;
+
   /// 字体下载失败消息
   ///
   /// In zh, this message translates to:

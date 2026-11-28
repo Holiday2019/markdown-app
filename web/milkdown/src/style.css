@@ -527,31 +527,38 @@ body {
   color: var(--milkdown-color-primary) !important;
 }
 
+/* 手机阅读优化：表格限宽在可视区内，单元格自动换行，避免整页横向滑动。
+   原 width:max-content + white-space:nowrap 会让宽表格撑出容器并触发横向滚动。 */
 .milkdown table {
   border-collapse: collapse;
-  width: max-content;
-  min-width: 100%;
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
   table-layout: auto;
   margin: 1em 0;
 }
 
 .milkdown .milkdown-table-block {
   margin: 1em 0;
+  /* 表格本身已经限宽，正常内容不再产生横向滚动；
+     auto 仅作为极端超宽内容（如超长代码块）的兜底，避免内容被裁切。 */
   overflow-x: auto;
   overflow-y: hidden;
   max-width: 100%;
   -webkit-overflow-scrolling: touch;
   overscroll-behavior-x: contain;
-  scrollbar-gutter: stable both-edges;
-  touch-action: pan-x pan-y;
+  /* 去掉 scrollbar-gutter：它会为滚动条预留两侧空间，让表格在窄屏上更挤。
+     表格已限宽，这里只保留纵向滚动手势，避免阅读时误触横滑。 */
+  touch-action: pan-y;
 }
 
 .milkdown table th,
 .milkdown table td {
   border: 1px solid var(--milkdown-color-outline);
-  white-space: nowrap;
-  word-break: normal;
-  overflow-wrap: normal;
+  /* 单元格文字自动换行；anywhere 保证长 URL / 无空格串也能断行，不撑宽列。 */
+  white-space: normal;
+  word-break: break-word;
+  overflow-wrap: anywhere;
   vertical-align: top;
   line-height: 1.45;
   padding: 6px 10px;

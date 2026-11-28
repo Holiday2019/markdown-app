@@ -7,6 +7,9 @@ import '../../../widgets/app_surface.dart';
 import '../../../widgets/glass_header_button.dart';
 import '../../../widgets/app_modal.dart';
 
+/// 文档三种视图形态：只读阅读 / 渲染编辑 / 源码编辑。
+enum EditorViewMode { reading, preview, source }
+
 class EditorHeader extends StatelessWidget {
   final String fileName;
   final String? fullFilePath;
@@ -20,8 +23,8 @@ class EditorHeader extends StatelessWidget {
   final VoidCallback? onMore;
   final bool isAutoSaving;
   final DateTime? lastSaveTime;
-  final bool isSourceMode;
-  final VoidCallback? onToggleMode;
+  final EditorViewMode? editorMode;
+  final ValueChanged<EditorViewMode>? onModeSelected;
 
   const EditorHeader({
     super.key,
@@ -37,8 +40,8 @@ class EditorHeader extends StatelessWidget {
     this.onMore,
     this.isAutoSaving = false,
     this.lastSaveTime,
-    this.isSourceMode = false,
-    this.onToggleMode,
+    this.editorMode,
+    this.onModeSelected,
   });
 
   String get _displayFileName =>
@@ -71,16 +74,9 @@ class EditorHeader extends StatelessWidget {
             ),
           ),
           const SizedBox(width: 8),
-          if (onToggleMode != null) ...[
-            GlassHeaderButton(
-              icon: isSourceMode ? Icons.visibility : Icons.edit,
-              onPressed: onToggleMode,
-              tooltip: isSourceMode
-                  ? AppLocalizations.of(context)!.switchToPreview
-                  : AppLocalizations.of(context)!.switchToSource,
-            ),
-            const SizedBox(width: 8),
-          ],
+          if (editorMode != null && onModeSelected != null)
+            _buildModeSwitcher(context, editorMode!, onModeSelected!),
+          const SizedBox(width: 8),
           _buildSaveButton(context),
           if (canUndo || canRedo) ...[
             const SizedBox(width: 8),
@@ -91,6 +87,65 @@ class EditorHeader extends StatelessWidget {
             GlassHeaderButton(icon: Icons.more_vert, onPressed: onMore!),
           ],
         ],
+      ),
+    );
+  }
+
+  /// 三态切换：阅读（只读）/ 渲染编辑 / 源码编辑。选中态高亮。
+  Widget _buildModeSwitcher(
+    BuildContext context,
+    EditorViewMode current,
+    ValueChanged<EditorViewMode> onSelected,
+  ) {
+    final colorScheme = Theme.of(context).colorScheme;
+    final l10n = AppLocalizations.of(context)!;
+
+    final items = <(EditorViewMode, IconData, String)>[
+      (EditorViewMode.reading, Icons.menu_book, l10n.modeReading),
+      (EditorViewMode.preview, Icons.visibility, l10n.modeRendered),
+      (EditorViewMode.source, Icons.code, l10n.modeSource),
+    ];
+
+    return AppSurface.builder(
+      role: SurfaceRole.modal,
+      borderRadius: BorderRadius.circular(12),
+      builder: (context) => Padding(
+        padding: const EdgeInsets.symmetric(horizontal: 3, vertical: 3),
+        child: Row(
+          mainAxisSize: MainAxisSize.min,
+          children: [
+            for (final (mode, icon, label) in items) ...[
+              Tooltip(
+                message: label,
+                child: Material(
+                  color: Colors.transparent,
+                  child: InkWell(
+                    borderRadius: BorderRadius.circular(9),
+                    onTap: () => onSelected(mode),
+                    child: Container(
+                      width: 38,
+                      height: 42,
+                      alignment: Alignment.center,
+                      decoration: BoxDecoration(
+                        color: mode == current
+                            ? colorScheme.primary.withValues(alpha: 0.14)
+                            : Colors.transparent,
+                        borderRadius: BorderRadius.circular(9),
+                      ),
+                      child: Icon(
+                        icon,
+                        size: 19,
+                        color: mode == current
+                            ? colorScheme.primary
+                            : context.appMutedIconColor,
+                      ),
+                    ),
+                  ),
+                ),
+              ),
+            ],
+          ],
+        ),
       ),
     );
   }

@@ -1075,6 +1075,15 @@ class AppLocalizationsZh extends AppLocalizations {
   String get switchToPreview => '切换到渲染编辑';
 
   @override
+  String get modeReading => '阅读（只读）';
+
+  @override
+  String get modeRendered => '渲染编辑';
+
+  @override
+  String get modeSource => '源码编辑';
+
+  @override
   String fontDownloadFailed(String fontName) {
     return '「$fontName」下载失败，请检查网络';
   }

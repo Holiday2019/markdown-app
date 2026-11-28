@@ -1115,6 +1115,15 @@ class AppLocalizationsEn extends AppLocalizations {
   String get switchToPreview => 'Switch to rendered editing';
 
   @override
+  String get modeReading => 'Read (view only)';
+
+  @override
+  String get modeRendered => 'Rendered editing';
+
+  @override
+  String get modeSource => 'Source editing';
+
+  @override
   String fontDownloadFailed(String fontName) {
     return 'Failed to download \"$fontName\". Please check your network.';
   }
