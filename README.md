@@ -124,7 +124,7 @@
 
 ### Android
 
-1. 前往本项目的 [GitHub Actions 构建产物](https://github.com/Holiday2019/markdown-app/actions) 下载 APK（在最新成功的 `Build Markdown APK (simple)` 工作流中，产物名为 `Markdown-APK-arm64`）。当前提供：
+1. 前往本项目的 [Releases 页面](https://github.com/Holiday2019/markdown-app/releases) 下载 `Markdown-arm64-reading.apk`。当前提供：
    - `arm64-v8a`：近几年的绝大多数手机与平板（约 26 MB）
    - 原作仓库提供其他架构的 APK，需要 `armeabi-v7a` / `x86_64` / `universal` 版本请前往 [原作 Releases](https://github.com/jiuxina/ushio-md/releases)。
 2. 安装后按引导页授予文件访问权限。
