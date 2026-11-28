@@ -139,21 +139,6 @@ class AppLocalizationsEn extends AppLocalizations {
   String get languageEn => 'English';
 
   @override
-  String get cloudSync => 'Cloud Sync';
-
-  @override
-  String get webdav => 'WebDAV';
-
-  @override
-  String get ftp => 'FTP';
-
-  @override
-  String get syncNow => 'Sync Now';
-
-  @override
-  String get syncing => 'Syncing...';
-
-  @override
   String get newFolder => 'New Folder';
 
   @override
@@ -525,15 +510,6 @@ class AppLocalizationsEn extends AppLocalizations {
   String get foundNewVersion => 'New Version Found';
 
   @override
-  String get cloudSyncConfig => 'Cloud Sync Configuration';
-
-  @override
-  String get syncServiceType => 'Sync Service Type';
-
-  @override
-  String get cloudFolderName => 'Cloud Folder Name';
-
-  @override
   String get folderNameHelper =>
       'Changing this name will rename the cloud folder (won\'t create new folder)';
 
@@ -542,13 +518,6 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get folderNameNoSlashes => 'Folder name cannot contain slashes';
-
-  @override
-  String get cloudPathPrefix => 'Cloud Path Prefix (Optional)';
-
-  @override
-  String get cloudPathHelper =>
-      'Full cloud folder path will be auto-completed as: path prefix';
 
   @override
   String get testing => 'Testing...';
@@ -589,15 +558,6 @@ class AppLocalizationsEn extends AppLocalizations {
   String get enterPassword => 'Please enter password';
 
   @override
-  String get ftpServerAddress => 'FTP Server Address';
-
-  @override
-  String get enterFtpServer => 'Please enter FTP server address';
-
-  @override
-  String get addressShouldStartWithFtp => 'Address should start with ftp://';
-
-  @override
   String get enterValidHost => 'Please enter a valid host address';
 
   @override
@@ -607,21 +567,6 @@ class AppLocalizationsEn extends AppLocalizations {
   String get portRange => 'Port number should be between 1-65535';
 
   @override
-  String get syncControls => 'Sync Controls';
-
-  @override
-  String get autoSync => 'Auto Sync';
-
-  @override
-  String get autoSyncDescription => 'Auto upload to cloud when saving files';
-
-  @override
-  String get syncStatus => 'Sync Status';
-
-  @override
-  String get syncService => 'Sync Service';
-
-  @override
   String get configStatus => 'Configuration Status';
 
   @override
@@ -629,12 +574,6 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get notConfigured => 'Not Configured';
-
-  @override
-  String get lastSync => 'Last Sync';
-
-  @override
-  String get neverSynced => 'Never synced';
 
   @override
   String get justNow => 'Just now';
@@ -659,9 +598,6 @@ class AppLocalizationsEn extends AppLocalizations {
   String syncComplete(int uploaded, int downloaded, String deleted) {
     return 'Sync complete: uploaded $uploaded, downloaded $downloaded$deleted';
   }
-
-  @override
-  String get syncPreview => 'Sync Preview';
 
   @override
   String willUpload(int count) {
@@ -693,12 +629,6 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get localVersion => 'Local';
-
-  @override
-  String get cloudVersion => 'Cloud';
-
-  @override
-  String get startSync => 'Start Sync';
 
   @override
   String get storageSettings => 'Storage Settings';
@@ -775,10 +705,6 @@ class AppLocalizationsEn extends AppLocalizations {
   String get reset => 'Reset';
 
   @override
-  String get workspaceFilesSyncToCloud =>
-      'Workspace files will automatically sync to cloud';
-
-  @override
   String filesCount(int count) {
     return '$count files';
   }
@@ -807,10 +733,6 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get inputWorkspaceFolderName => 'Enter new workspace folder name:';
-
-  @override
-  String get warningChangeNameRequiresCloudSync =>
-      'Note: Cloud sync needs to be reconfigured after changing the name';
 
   @override
   String get nameCannotBeEmpty => 'Name cannot be empty';
@@ -866,9 +788,6 @@ class AppLocalizationsEn extends AppLocalizations {
   String wordCount(int chars, int glyphs, int words) {
     return '$chars chars · $glyphs glyphs · $words words';
   }
-
-  @override
-  String get ftpFormatHelper => 'Format: ftp://host:port';
 
   @override
   String get icon2 => 'Icon 2';

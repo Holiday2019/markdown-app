@@ -374,12 +374,4 @@ class AppConstants {
     '.webp',
     '.svg',
   ];
-
-  // ==================== 云同步配置 ====================
-
-  /// 默认同步文件夹名称
-  static const String defaultSyncFolderName = 'biji-MD';
-
-  /// 默认 FTP 端口
-  static const int defaultFtpPort = 21;
 }

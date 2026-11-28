@@ -138,21 +138,6 @@ class AppLocalizationsZh extends AppLocalizations {
   String get languageEn => 'English';
 
   @override
-  String get cloudSync => '云同步';
-
-  @override
-  String get webdav => 'WebDAV';
-
-  @override
-  String get ftp => 'FTP';
-
-  @override
-  String get syncNow => '立即同步';
-
-  @override
-  String get syncing => '同步中...';
-
-  @override
   String get newFolder => '新建文件夹';
 
   @override
@@ -512,15 +497,6 @@ class AppLocalizationsZh extends AppLocalizations {
   String get foundNewVersion => '发现新版本';
 
   @override
-  String get cloudSyncConfig => '云同步服务配置';
-
-  @override
-  String get syncServiceType => '同步服务类型';
-
-  @override
-  String get cloudFolderName => '云端文件夹名称';
-
-  @override
   String get folderNameHelper => '修改此名称将重命名云端文件夹（不会创建新文件夹）';
 
   @override
@@ -528,12 +504,6 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get folderNameNoSlashes => '文件夹名称不能包含斜杠';
-
-  @override
-  String get cloudPathPrefix => '云端路径前缀（可选）';
-
-  @override
-  String get cloudPathHelper => '云端文件夹的完整路径会自动补齐为：路径前缀';
 
   @override
   String get testing => '测试中...';
@@ -572,15 +542,6 @@ class AppLocalizationsZh extends AppLocalizations {
   String get enterPassword => '请输入密码';
 
   @override
-  String get ftpServerAddress => 'FTP 服务器地址';
-
-  @override
-  String get enterFtpServer => '请输入FTP服务器地址';
-
-  @override
-  String get addressShouldStartWithFtp => '地址应以 ftp:// 开头';
-
-  @override
   String get enterValidHost => '请输入有效的主机地址';
 
   @override
@@ -590,21 +551,6 @@ class AppLocalizationsZh extends AppLocalizations {
   String get portRange => '端口号应在 1-65535 之间';
 
   @override
-  String get syncControls => '同步控制';
-
-  @override
-  String get autoSync => '自动同步';
-
-  @override
-  String get autoSyncDescription => '保存文件时自动上传到云端';
-
-  @override
-  String get syncStatus => '同步状态';
-
-  @override
-  String get syncService => '同步服务';
-
-  @override
   String get configStatus => '配置状态';
 
   @override
@@ -612,12 +558,6 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get notConfigured => '未配置';
-
-  @override
-  String get lastSync => '上次同步';
-
-  @override
-  String get neverSynced => '从未同步';
 
   @override
   String get justNow => '刚刚';
@@ -642,9 +582,6 @@ class AppLocalizationsZh extends AppLocalizations {
   String syncComplete(int uploaded, int downloaded, String deleted) {
     return '同步完成：上传 $uploaded，下载 $downloaded$deleted';
   }
-
-  @override
-  String get syncPreview => '同步预览';
 
   @override
   String willUpload(int count) {
@@ -675,12 +612,6 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get localVersion => '本地';
-
-  @override
-  String get cloudVersion => '云端';
-
-  @override
-  String get startSync => '开始同步';
 
   @override
   String get storageSettings => '存储设置';
@@ -752,9 +683,6 @@ class AppLocalizationsZh extends AppLocalizations {
   String get reset => '重置';
 
   @override
-  String get workspaceFilesSyncToCloud => '工作区文件会自动同步到云端';
-
-  @override
   String filesCount(int count) {
     return '$count 个文件';
   }
@@ -781,9 +709,6 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get inputWorkspaceFolderName => '输入新的工作区文件夹名称：';
-
-  @override
-  String get warningChangeNameRequiresCloudSync => '注意：更改名称后需要重新配置云同步';
 
   @override
   String get nameCannotBeEmpty => '名称不能为空';
@@ -838,9 +763,6 @@ class AppLocalizationsZh extends AppLocalizations {
   String wordCount(int chars, int glyphs, int words) {
     return '$chars 字符 · $glyphs 文字 · $words 单词';
   }
-
-  @override
-  String get ftpFormatHelper => '格式：ftp://主机:端口';
 
   @override
   String get icon2 => '图标 2';

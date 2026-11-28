@@ -205,7 +205,7 @@ class _ImportDialog extends StatelessWidget {
                 const SizedBox(width: 8),
                 Expanded(
                   child: Text(
-                    '导入到"我的文件"后，文件将被云同步备份',
+                    '导入到"我的文件"后，可在文件管理中查看',
                     style: Theme.of(context).textTheme.bodySmall?.copyWith(
                       color: Theme.of(context).colorScheme.onSurfaceVariant,
                     ),

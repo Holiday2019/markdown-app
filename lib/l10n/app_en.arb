@@ -32,7 +32,7 @@
   "@firstLaunchComplete": {
     "description": "First launch complete message"
   },
-  "newVersionFound": "New version {version} found. Go to About page to update.",
+  "newVersionFound": "New Version Found",
   "@newVersionFound": {
     "description": "New version found message",
     "placeholders": {
@@ -106,11 +106,6 @@
   "language": "Language",
   "languageZh": "中文",
   "languageEn": "English",
-  "cloudSync": "Cloud Sync",
-  "webdav": "WebDAV",
-  "ftp": "FTP",
-  "syncNow": "Sync Now",
-  "syncing": "Syncing...",
   "newFolder": "New Folder",
   "rename": "Rename",
   "copy": "Copy",
@@ -221,7 +216,6 @@
       }
     }
   },
-  "newVersionFound": "New Version Found",
   "newVersionAvailable": "Version {version} is now available. Update now?",
   "@newVersionAvailable": {
     "placeholders": {
@@ -255,7 +249,6 @@
   "storagePermissionManualHint": "On Android 11 or later, turn it on manually in system settings.",
   "storagePermissionDenied": "Grant storage permission in Settings",
   "openSettings": "Open settings",
-  "myFiles": "My Files",
   "@myFiles": {
     "description": "My files section"
   },
@@ -311,10 +304,6 @@
   "@reset": {
     "description": "Reset button"
   },
-  "workspaceFilesSyncToCloud": "Workspace files will automatically sync to cloud",
-  "@workspaceFilesSyncToCloud": {
-    "description": "Workspace sync info"
-  },
   "filesCount": "{count} files",
   "@filesCount": {
     "description": "Number of files",
@@ -356,10 +345,6 @@
   "inputWorkspaceFolderName": "Enter new workspace folder name:",
   "@inputWorkspaceFolderName": {
     "description": "Input workspace folder name hint"
-  },
-  "warningChangeNameRequiresCloudSync": "Note: Cloud sync needs to be reconfigured after changing the name",
-  "@warningChangeNameRequiresCloudSync": {
-    "description": "Warning about cloud sync after name change"
   },
   "nameCannotBeEmpty": "Name cannot be empty",
   "@nameCannotBeEmpty": {
@@ -407,18 +392,6 @@
   "@basePathUpdated": {
     "description": "Base path updated message"
   },
-  "cloudSyncConfig": "Cloud Sync Configuration",
-  "@cloudSyncConfig": {
-    "description": "Cloud sync configuration title"
-  },
-  "syncServiceType": "Sync Service Type",
-  "@syncServiceType": {
-    "description": "Sync service type dropdown label"
-  },
-  "cloudFolderName": "Cloud Folder Name",
-  "@cloudFolderName": {
-    "description": "Cloud folder name input label"
-  },
   "folderNameHelper": "Changing this name will rename the cloud folder (won't create new folder)",
   "@folderNameHelper": {
     "description": "Folder name helper text"
@@ -430,14 +403,6 @@
   "folderNameNoSlashes": "Folder name cannot contain slashes",
   "@folderNameNoSlashes": {
     "description": "Folder name validation message (contains slashes)"
-  },
-  "cloudPathPrefix": "Cloud Path Prefix (Optional)",
-  "@cloudPathPrefix": {
-    "description": "Cloud path prefix input label"
-  },
-  "cloudPathHelper": "Full cloud folder path will be auto-completed as: path prefix",
-  "@cloudPathHelper": {
-    "description": "Cloud path helper text"
   },
   "testing": "Testing...",
   "@testing": {
@@ -487,18 +452,6 @@
   "@enterPassword": {
     "description": "Password validation message"
   },
-  "ftpServerAddress": "FTP Server Address",
-  "@ftpServerAddress": {
-    "description": "FTP server address input label"
-  },
-  "enterFtpServer": "Please enter FTP server address",
-  "@enterFtpServer": {
-    "description": "FTP server address validation message"
-  },
-  "addressShouldStartWithFtp": "Address should start with ftp://",
-  "@addressShouldStartWithFtp": {
-    "description": "FTP address format validation message"
-  },
   "enterValidHost": "Please enter a valid host address",
   "@enterValidHost": {
     "description": "Host address validation message"
@@ -511,26 +464,6 @@
   "@portRange": {
     "description": "Port range validation message"
   },
-  "syncControls": "Sync Controls",
-  "@syncControls": {
-    "description": "Sync controls title"
-  },
-  "autoSync": "Auto Sync",
-  "@autoSync": {
-    "description": "Auto sync switch label"
-  },
-  "autoSyncDescription": "Auto upload to cloud when saving files",
-  "@autoSyncDescription": {
-    "description": "Auto sync description"
-  },
-  "syncStatus": "Sync Status",
-  "@syncStatus": {
-    "description": "Sync status title"
-  },
-  "syncService": "Sync Service",
-  "@syncService": {
-    "description": "Sync service label"
-  },
   "configStatus": "Configuration Status",
   "@configStatus": {
     "description": "Configuration status label"
@@ -542,14 +475,6 @@
   "notConfigured": "Not Configured",
   "@notConfigured": {
     "description": "Not configured status"
-  },
-  "lastSync": "Last Sync",
-  "@lastSync": {
-    "description": "Last sync label"
-  },
-  "neverSynced": "Never synced",
-  "@neverSynced": {
-    "description": "Never synced status"
   },
   "justNow": "Just now",
   "@justNow": {
@@ -580,25 +505,6 @@
   "cannotConnectServer": "Cannot connect to server",
   "@cannotConnectServer": {
     "description": "Cannot connect to server error"
-  },
-  "syncComplete": "Sync complete: uploaded {uploaded}, downloaded {downloaded}{deleted}",
-  "@syncComplete": {
-    "description": "Sync complete message",
-    "placeholders": {
-      "uploaded": {
-        "type": "int"
-      },
-      "downloaded": {
-        "type": "int"
-      },
-      "deleted": {
-        "type": "String"
-      }
-    }
-  },
-  "syncPreview": "Sync Preview",
-  "@syncPreview": {
-    "description": "Sync preview dialog title"
   },
   "willUpload": "📤 Will upload {count} files",
   "@willUpload": {
@@ -647,14 +553,6 @@
   "@localVersion": {
     "description": "Local version label"
   },
-  "cloudVersion": "Cloud",
-  "@cloudVersion": {
-    "description": "Cloud version label"
-  },
-  "startSync": "Start Sync",
-  "@startSync": {
-    "description": "Start sync button"
-  },
   "saveSuccess": "Saved",
   "@saveSuccess": {
     "description": "Save success notification"
@@ -695,10 +593,6 @@
       }
     }
   },
-  "ftpFormatHelper": "Format: ftp://host:port",
-  "@ftpFormatHelper": {
-    "description": "FTP format helper text"
-  },
   "icon2": "Icon 2",
   "hidden": "Hidden",
   "homeIconSelectorHint": "Select the icon displayed in the top left corner of the home page",
@@ -706,17 +600,24 @@
   "appIconChanged": "App icon changed successfully",
   "appIconChangeFailed": "Failed to change app icon",
   "selectFromGallery": "Select from Gallery",
-  "customImage": "Custom Image",
   "homeTitleHint": "Custom text displayed next to the home icon",
   "appIconSelectorHint": "Select the app icon displayed on home screen",
   "brightness": "Brightness",
-  "@brightness": { "description": "Brightness setting" },
+  "@brightness": {
+    "description": "Brightness setting"
+  },
   "noHeadingsFound": "No headings found",
-  "@noHeadingsFound": { "description": "No headings found in TOC overlay" },
+  "@noHeadingsFound": {
+    "description": "No headings found in TOC overlay"
+  },
   "clearHistory": "Clear History",
-  "@clearHistory": { "description": "Clear history tooltip" },
+  "@clearHistory": {
+    "description": "Clear history tooltip"
+  },
   "clearHistoryConfirm": "Clear History",
-  "@clearHistoryConfirm": { "description": "Clear history dialog title" },
+  "@clearHistoryConfirm": {
+    "description": "Clear history dialog title"
+  },
   "clearHistoryConfirmMessage": "Are you sure you want to clear all recent {type} records?",
   "@clearHistoryConfirmMessage": {
     "description": "Clear history confirmation message",
@@ -727,33 +628,60 @@
     }
   },
   "file": "File",
-  "@file": { "description": "File label" },
+  "@file": {
+    "description": "File label"
+  },
   "folder": "Folder",
-  "@folder": { "description": "Folder label" },
+  "@folder": {
+    "description": "Folder label"
+  },
   "files": "Files",
-  "@files": { "description": "Files label (plural)" },
+  "@files": {
+    "description": "Files label (plural)"
+  },
   "noRecentFiles": "No recent files",
-  "@noRecentFiles": { "description": "Empty state for recent files" },
+  "@noRecentFiles": {
+    "description": "Empty state for recent files"
+  },
   "noRecentFolders": "No recent folders",
-  "@noRecentFolders": { "description": "Empty state for recent folders" },
-  "folderNotFound": "Folder not found",
-  "@folderNotFound": { "description": "Folder not found error" },
+  "@noRecentFolders": {
+    "description": "Empty state for recent folders"
+  },
+  "@folderNotFound": {
+    "description": "Folder not found error"
+  },
   "newMarkdown": "New Markdown",
-  "@newMarkdown": { "description": "New markdown file menu item" },
+  "@newMarkdown": {
+    "description": "New markdown file menu item"
+  },
   "createFolder": "Create Folder",
-  "@createFolder": { "description": "Create folder dialog title" },
+  "@createFolder": {
+    "description": "Create folder dialog title"
+  },
   "folderName": "Folder Name",
-  "@folderName": { "description": "Folder name input label" },
+  "@folderName": {
+    "description": "Folder name input label"
+  },
   "createFailed": "Creation failed",
-  "@createFailed": { "description": "Creation failed error" },
+  "@createFailed": {
+    "description": "Creation failed error"
+  },
   "create": "Create",
-  "@create": { "description": "Create button" },
+  "@create": {
+    "description": "Create button"
+  },
   "loadFailed": "Loading failed",
-  "@loadFailed": { "description": "Loading failed error" },
+  "@loadFailed": {
+    "description": "Loading failed error"
+  },
   "folderEmpty": "This folder is empty",
-  "@folderEmpty": { "description": "Empty folder message" },
+  "@folderEmpty": {
+    "description": "Empty folder message"
+  },
   "noMatchingFiles": "No matching files found",
-  "@noMatchingFiles": { "description": "No search results message" },
+  "@noMatchingFiles": {
+    "description": "No search results message"
+  },
   "fileCount": "{count} files",
   "@fileCount": {
     "description": "File count display",
@@ -764,107 +692,209 @@
     }
   },
   "searchFiles": "Search files...",
-  "@searchFiles": { "description": "Search files hint" },
+  "@searchFiles": {
+    "description": "Search files hint"
+  },
   "sortBy": "Sort by",
-  "@sortBy": { "description": "Sort menu title" },
+  "@sortBy": {
+    "description": "Sort menu title"
+  },
   "customSort": "Custom Sort",
-  "@customSort": { "description": "Custom sort option" },
+  "@customSort": {
+    "description": "Custom sort option"
+  },
   "nameAZ": "Name A-Z",
-  "@nameAZ": { "description": "Sort by name ascending" },
+  "@nameAZ": {
+    "description": "Sort by name ascending"
+  },
   "nameZA": "Name Z-A",
-  "@nameZA": { "description": "Sort by name descending" },
+  "@nameZA": {
+    "description": "Sort by name descending"
+  },
   "recentModified": "Recently Modified",
-  "@recentModified": { "description": "Sort by recent modification" },
+  "@recentModified": {
+    "description": "Sort by recent modification"
+  },
   "oldestModified": "Oldest Modified",
-  "@oldestModified": { "description": "Sort by oldest modification" },
+  "@oldestModified": {
+    "description": "Sort by oldest modification"
+  },
   "largestFirst": "Largest First",
-  "@largestFirst": { "description": "Sort by largest size" },
+  "@largestFirst": {
+    "description": "Sort by largest size"
+  },
   "smallestFirst": "Smallest First",
-  "@smallestFirst": { "description": "Sort by smallest size" },
+  "@smallestFirst": {
+    "description": "Sort by smallest size"
+  },
   "cardColor": "Card Color",
-  "@cardColor": { "description": "Card color setting" },
+  "@cardColor": {
+    "description": "Card color setting"
+  },
   "customCardColor": "Custom Card Color",
-  "@customCardColor": { "description": "Custom card color toggle" },
+  "@customCardColor": {
+    "description": "Custom card color toggle"
+  },
   "useThemeDefault": "Use Theme Default",
-  "@useThemeDefault": { "description": "Use theme default color" },
+  "@useThemeDefault": {
+    "description": "Use theme default color"
+  },
   "cardAppearance": "Card Appearance",
-  "@cardAppearance": { "description": "Card appearance section title" },
+  "@cardAppearance": {
+    "description": "Card appearance section title"
+  },
   "codeBlockTheme": "Code Block Theme",
-  "@codeBlockTheme": { "description": "Code block theme setting" },
+  "@codeBlockTheme": {
+    "description": "Code block theme setting"
+  },
   "codeBlockThemeAuto": "Follow App Theme",
-  "@codeBlockThemeAuto": { "description": "Auto code block theme" },
+  "@codeBlockThemeAuto": {
+    "description": "Auto code block theme"
+  },
   "codeBlockThemeOneDark": "One Dark",
-  "@codeBlockThemeOneDark": { "description": "One Dark code block theme" },
+  "@codeBlockThemeOneDark": {
+    "description": "One Dark code block theme"
+  },
   "codeBlockThemeOneLight": "One Light",
-  "@codeBlockThemeOneLight": { "description": "One Light code block theme" },
+  "@codeBlockThemeOneLight": {
+    "description": "One Light code block theme"
+  },
   "codeBlockThemeGithubDark": "GitHub Dark",
-  "@codeBlockThemeGithubDark": { "description": "GitHub Dark code block theme" },
+  "@codeBlockThemeGithubDark": {
+    "description": "GitHub Dark code block theme"
+  },
   "codeBlockThemeGithubLight": "GitHub Light",
-  "@codeBlockThemeGithubLight": { "description": "GitHub Light code block theme" },
+  "@codeBlockThemeGithubLight": {
+    "description": "GitHub Light code block theme"
+  },
   "codeBlockThemeNord": "Nord",
-  "@codeBlockThemeNord": { "description": "Nord code block theme" },
+  "@codeBlockThemeNord": {
+    "description": "Nord code block theme"
+  },
   "codeBlockThemeMaterial": "Material",
-  "@codeBlockThemeMaterial": { "description": "Material code block theme" },
+  "@codeBlockThemeMaterial": {
+    "description": "Material code block theme"
+  },
   "customThemeColor": "Custom Theme Color",
-  "@customThemeColor": { "description": "Custom theme color toggle" },
+  "@customThemeColor": {
+    "description": "Custom theme color toggle"
+  },
   "accentFromImage": "Pick accent color from image",
-  "@accentFromImage": { "description": "Extract accent color from an image" },
+  "@accentFromImage": {
+    "description": "Extract accent color from an image"
+  },
   "accentFromImageFailed": "Could not extract colors from that image",
-  "@accentFromImageFailed": { "description": "Image color extraction failure" },
+  "@accentFromImageFailed": {
+    "description": "Image color extraction failure"
+  },
   "letterSpacingDesc": "Adjust horizontal spacing between characters",
-  "@letterSpacingDesc": { "description": "Letter spacing setting description" },
+  "@letterSpacingDesc": {
+    "description": "Letter spacing setting description"
+  },
   "paragraphSpacingDesc": "Adjust vertical spacing between paragraphs",
-  "@paragraphSpacingDesc": { "description": "Paragraph spacing setting description" },
+  "@paragraphSpacingDesc": {
+    "description": "Paragraph spacing setting description"
+  },
   "lineHeightDesc": "Adjust vertical spacing between lines of text",
-  "@lineHeightDesc": { "description": "Line height setting description" },
+  "@lineHeightDesc": {
+    "description": "Line height setting description"
+  },
   "startupBehavior": "Startup Behavior",
-  "@startupBehavior": { "description": "Startup behavior setting" },
+  "@startupBehavior": {
+    "description": "Startup behavior setting"
+  },
   "startupShowBlank": "Show Blank Page",
-  "@startupShowBlank": { "description": "Show blank page on startup" },
+  "@startupShowBlank": {
+    "description": "Show blank page on startup"
+  },
   "startupRestoreLast": "Restore Last File",
-  "@startupRestoreLast": { "description": "Restore last opened file on startup" },
+  "@startupRestoreLast": {
+    "description": "Restore last opened file on startup"
+  },
   "startupRestoreLastDesc": "Automatically open the last edited file",
-  "@startupRestoreLastDesc": { "description": "Restore last file description" },
+  "@startupRestoreLastDesc": {
+    "description": "Restore last file description"
+  },
   "saveOnExit": "Save on Exit",
-  "@saveOnExit": { "description": "Save on exit" },
+  "@saveOnExit": {
+    "description": "Save on exit"
+  },
   "enableSaveOnExit": "Auto-save on Exit",
-  "@enableSaveOnExit": { "description": "Enable auto-save on exit" },
+  "@enableSaveOnExit": {
+    "description": "Enable auto-save on exit"
+  },
   "saveOnExitDesc": "Automatically save unsaved changes when exiting document",
-  "@saveOnExitDesc": { "description": "Save on exit description" },
+  "@saveOnExitDesc": {
+    "description": "Save on exit description"
+  },
   "onOpen": "On Open",
-  "@onOpen": { "description": "On open option label" },
+  "@onOpen": {
+    "description": "On open option label"
+  },
   "uiFontColor": "UI Font Color",
-  "@uiFontColor": { "description": "UI font color setting" },
+  "@uiFontColor": {
+    "description": "UI font color setting"
+  },
   "customUiFontColor": "Custom Font Color",
-  "@customUiFontColor": { "description": "Custom UI font color toggle" },
+  "@customUiFontColor": {
+    "description": "Custom UI font color toggle"
+  },
   "globalIconColor": "Global Icon Color",
-  "@globalIconColor": { "description": "Global icon color setting" },
+  "@globalIconColor": {
+    "description": "Global icon color setting"
+  },
   "customGlobalIconColor": "Custom Global Icon Color",
-  "@customGlobalIconColor": { "description": "Custom global icon color toggle" },
+  "@customGlobalIconColor": {
+    "description": "Custom global icon color toggle"
+  },
   "globalIconColorDesc": "Use the selected color for all app icons when enabled",
-  "@globalIconColorDesc": { "description": "Global icon color description" },
+  "@globalIconColorDesc": {
+    "description": "Global icon color description"
+  },
   "editorFontColor": "Editor Font Color",
-  "@editorFontColor": { "description": "Editor font color setting" },
+  "@editorFontColor": {
+    "description": "Editor font color setting"
+  },
   "customEditorFontColor": "Custom Font Color",
-  "@customEditorFontColor": { "description": "Custom editor font color toggle" },
+  "@customEditorFontColor": {
+    "description": "Custom editor font color toggle"
+  },
   "editorFontColorDesc": "Applies to document text and the editing area, not the app UI",
-  "@editorFontColorDesc": { "description": "Editor font color description" },
+  "@editorFontColorDesc": {
+    "description": "Editor font color description"
+  },
   "previewText": "Preview Text",
-  "@previewText": { "description": "Color preview text" },
+  "@previewText": {
+    "description": "Color preview text"
+  },
   "colorThemeSettings": "Colors & Theme",
-  "@colorThemeSettings": { "description": "Color and theme settings title" },
+  "@colorThemeSettings": {
+    "description": "Color and theme settings title"
+  },
   "colorThemeSettingsDesc": "Theme mode, accent color, light and dark palettes",
-  "@colorThemeSettingsDesc": { "description": "Color and theme description" },
+  "@colorThemeSettingsDesc": {
+    "description": "Color and theme description"
+  },
   "textAndFontSettings": "Text & Fonts",
-  "@textAndFontSettings": { "description": "Text and font settings title" },
+  "@textAndFontSettings": {
+    "description": "Text and font settings title"
+  },
   "textAndFontSettingsDesc": "Language, fonts, UI and editor text colors, code theme",
-  "@textAndFontSettingsDesc": { "description": "Text and font description" },
+  "@textAndFontSettingsDesc": {
+    "description": "Text and font description"
+  },
   "surfaceAndBackgroundSettings": "Surfaces & Background",
-  "@surfaceAndBackgroundSettings": { "description": "Surface and background settings title" },
+  "@surfaceAndBackgroundSettings": {
+    "description": "Surface and background settings title"
+  },
   "surfaceAndBackgroundSettingsDesc": "UI style, cards, icons, nav bar, backgrounds and home appearance",
-  "@surfaceAndBackgroundSettingsDesc": { "description": "Surface and background description" },
+  "@surfaceAndBackgroundSettingsDesc": {
+    "description": "Surface and background description"
+  },
   "downloadFont": "Download Font",
-  "@downloadFont": { "description": "Download font dialog title" },
+  "@downloadFont": {
+    "description": "Download font dialog title"
+  },
   "downloadFontConfirm": "Download \"{fontName}\" font?",
   "@downloadFontConfirm": {
     "description": "Download font confirmation message",
@@ -876,9 +906,13 @@
     }
   },
   "downloadFontNote": "Font will be downloaded from the internet. Network connection required for first use.",
-  "@downloadFontNote": { "description": "Download font note" },
+  "@downloadFontNote": {
+    "description": "Download font note"
+  },
   "download": "Download",
-  "@download": { "description": "Download button" },
+  "@download": {
+    "description": "Download button"
+  },
   "downloadingFont": "Downloading \"{fontName}\"...",
   "@downloadingFont": {
     "description": "Downloading font progress message",
@@ -902,7 +936,11 @@
   "selectItems": "Select items",
   "selectedItemCount": "{count} selected",
   "@selectedItemCount": {
-    "placeholders": { "count": { "type": "int" } }
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
   },
   "selectAllItems": "Select all",
   "invertSelection": "Invert selection",
@@ -910,13 +948,21 @@
   "deleteSelectedItems": "Delete",
   "deleteSelectedConfirmation": "Delete {count} selected items? This cannot be undone.",
   "@deleteSelectedConfirmation": {
-    "placeholders": { "count": { "type": "int" } }
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
   },
   "batchOperationSummary": "{succeeded} succeeded, {failed} failed",
   "@batchOperationSummary": {
     "placeholders": {
-      "succeeded": { "type": "int" },
-      "failed": { "type": "int" }
+      "succeeded": {
+        "type": "int"
+      },
+      "failed": {
+        "type": "int"
+      }
     }
   },
   "batchOperationFailed": "Some items could not be processed",

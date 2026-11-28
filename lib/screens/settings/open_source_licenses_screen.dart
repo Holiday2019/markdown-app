@@ -84,16 +84,6 @@ class OpenSourceLicensesScreen extends StatelessWidget {
       'https://github.com/dart-lang/tools/tree/main/pkgs/markdown',
     ),
     _LicenseItem(
-      'webdav_client',
-      'MIT',
-      'https://github.com/xpwu/webdav_client',
-    ),
-    _LicenseItem(
-      'ftpconnect',
-      'MIT',
-      'https://github.com/robertoszek/ftpconnect',
-    ),
-    _LicenseItem(
       'share_plus',
       'BSD-3-Clause',
       'https://github.com/fluttercommunity/plus_plugins/tree/main/packages/share_plus/share_plus',

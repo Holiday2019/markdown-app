@@ -49,8 +49,6 @@ void main() {
       expect(provider.fontSize, 16.0);
       expect(provider.autoSave, false);
       expect(provider.autoSaveInterval, 30);
-      expect(provider.webdavUrl, isEmpty);
-      expect(provider.syncFolderName, 'biji-MD');
       expect(provider.buttonStyleMode, AppButtonStyleMode.liquidGlass);
       expect(provider.customIconColor, isNull);
       expect(provider.customCardColor, isNull);
@@ -318,37 +316,6 @@ void main() {
         prefs.getString('button_style_mode'),
         AppButtonStyleMode.softShadow.name,
       );
-    });
-
-    test('WebDAV 密码应存储在 SecureStorage 中', () async {
-      const password = 'secret_password';
-      await provider.setWebdavPassword(password);
-
-      // 使用安全方法验证密码
-      final creds = provider.getWebdavCredentials();
-      expect(creds['password'], password);
-
-      // 验证 SecureStorage
-      const storage = FlutterSecureStorage();
-      expect(await storage.read(key: 'webdav_password'), password);
-    });
-
-    test('setAutoSyncEnabled 应更新状态', () async {
-      await provider.setAutoSyncEnabled(true);
-      expect(provider.autoSyncEnabled, true);
-      await flushPersist();
-
-      final prefs = await SharedPreferences.getInstance();
-      expect(prefs.getBool('auto_sync_enabled'), true);
-    });
-
-    test('setSyncFolderName 应更新状态', () async {
-      await provider.setSyncFolderName('MyFolder');
-      expect(provider.syncFolderName, 'MyFolder');
-      await flushPersist();
-
-      final prefs = await SharedPreferences.getInstance();
-      expect(prefs.getString('sync_folder_name'), 'MyFolder');
     });
 
     test('编辑器背景模糊设置应更新并持久化', () async {

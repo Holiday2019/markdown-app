@@ -5,7 +5,6 @@ import 'package:mdreader/screens/settings/about_screen.dart';
 import 'package:mdreader/screens/settings/appearance/appearance_utils.dart';
 import 'package:mdreader/screens/settings/appearance/background_settings_screen.dart';
 import 'package:mdreader/screens/settings/appearance/font_settings_screen.dart';
-import 'package:mdreader/screens/settings/cloud_sync_screen.dart';
 import 'package:mdreader/screens/settings/editor_settings_screen.dart';
 import 'package:mdreader/screens/settings/storage_settings_screen.dart';
 import 'package:provider/provider.dart';
@@ -20,7 +19,6 @@ void main() {
     'surface settings': const BackgroundSettingsScreen(),
     'editor settings': const EditorSettingsScreen(),
     'storage settings': const StorageSettingsScreen(),
-    'cloud settings': const CloudSyncScreen(),
     'about settings': const AboutScreen(),
   };
 

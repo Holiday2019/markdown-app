@@ -350,36 +350,6 @@ abstract class AppLocalizations {
   /// **'English'**
   String get languageEn;
 
-  /// 云同步设置
-  ///
-  /// In zh, this message translates to:
-  /// **'云同步'**
-  String get cloudSync;
-
-  /// WebDAV 同步
-  ///
-  /// In zh, this message translates to:
-  /// **'WebDAV'**
-  String get webdav;
-
-  /// FTP 同步
-  ///
-  /// In zh, this message translates to:
-  /// **'FTP'**
-  String get ftp;
-
-  /// 立即同步按钮
-  ///
-  /// In zh, this message translates to:
-  /// **'立即同步'**
-  String get syncNow;
-
-  /// 同步中状态
-  ///
-  /// In zh, this message translates to:
-  /// **'同步中...'**
-  String get syncing;
-
   /// 新建文件夹
   ///
   /// In zh, this message translates to:
@@ -1076,24 +1046,6 @@ abstract class AppLocalizations {
   /// **'发现新版本'**
   String get foundNewVersion;
 
-  /// 云同步服务配置标题
-  ///
-  /// In zh, this message translates to:
-  /// **'云同步服务配置'**
-  String get cloudSyncConfig;
-
-  /// 同步服务类型下拉框标签
-  ///
-  /// In zh, this message translates to:
-  /// **'同步服务类型'**
-  String get syncServiceType;
-
-  /// 云端文件夹名称输入框标签
-  ///
-  /// In zh, this message translates to:
-  /// **'云端文件夹名称'**
-  String get cloudFolderName;
-
   /// 文件夹名称帮助文本
   ///
   /// In zh, this message translates to:
@@ -1111,18 +1063,6 @@ abstract class AppLocalizations {
   /// In zh, this message translates to:
   /// **'文件夹名称不能包含斜杠'**
   String get folderNameNoSlashes;
-
-  /// 云端路径前缀输入框标签
-  ///
-  /// In zh, this message translates to:
-  /// **'云端路径前缀（可选）'**
-  String get cloudPathPrefix;
-
-  /// 云端路径帮助文本
-  ///
-  /// In zh, this message translates to:
-  /// **'云端文件夹的完整路径会自动补齐为：路径前缀'**
-  String get cloudPathHelper;
 
   /// 测试中状态
   ///
@@ -1196,24 +1136,6 @@ abstract class AppLocalizations {
   /// **'请输入密码'**
   String get enterPassword;
 
-  /// FTP 服务器地址输入框标签
-  ///
-  /// In zh, this message translates to:
-  /// **'FTP 服务器地址'**
-  String get ftpServerAddress;
-
-  /// FTP 服务器地址验证消息
-  ///
-  /// In zh, this message translates to:
-  /// **'请输入FTP服务器地址'**
-  String get enterFtpServer;
-
-  /// FTP 地址格式验证消息
-  ///
-  /// In zh, this message translates to:
-  /// **'地址应以 ftp:// 开头'**
-  String get addressShouldStartWithFtp;
-
   /// 主机地址验证消息
   ///
   /// In zh, this message translates to:
@@ -1232,36 +1154,6 @@ abstract class AppLocalizations {
   /// **'端口号应在 1-65535 之间'**
   String get portRange;
 
-  /// 同步控制标题
-  ///
-  /// In zh, this message translates to:
-  /// **'同步控制'**
-  String get syncControls;
-
-  /// 自动同步开关标签
-  ///
-  /// In zh, this message translates to:
-  /// **'自动同步'**
-  String get autoSync;
-
-  /// 自动同步描述
-  ///
-  /// In zh, this message translates to:
-  /// **'保存文件时自动上传到云端'**
-  String get autoSyncDescription;
-
-  /// 同步状态标题
-  ///
-  /// In zh, this message translates to:
-  /// **'同步状态'**
-  String get syncStatus;
-
-  /// 同步服务标签
-  ///
-  /// In zh, this message translates to:
-  /// **'同步服务'**
-  String get syncService;
-
   /// 配置状态标签
   ///
   /// In zh, this message translates to:
@@ -1279,18 +1171,6 @@ abstract class AppLocalizations {
   /// In zh, this message translates to:
   /// **'未配置'**
   String get notConfigured;
-
-  /// 上次同步标签
-  ///
-  /// In zh, this message translates to:
-  /// **'上次同步'**
-  String get lastSync;
-
-  /// 从未同步状态
-  ///
-  /// In zh, this message translates to:
-  /// **'从未同步'**
-  String get neverSynced;
 
   /// 刚刚
   ///
@@ -1327,12 +1207,6 @@ abstract class AppLocalizations {
   /// In zh, this message translates to:
   /// **'同步完成：上传 {uploaded}，下载 {downloaded}{deleted}'**
   String syncComplete(int uploaded, int downloaded, String deleted);
-
-  /// 同步预览对话框标题
-  ///
-  /// In zh, this message translates to:
-  /// **'同步预览'**
-  String get syncPreview;
 
   /// 将上传文件数
   ///
@@ -1381,18 +1255,6 @@ abstract class AppLocalizations {
   /// In zh, this message translates to:
   /// **'本地'**
   String get localVersion;
-
-  /// 云端版本标签
-  ///
-  /// In zh, this message translates to:
-  /// **'云端'**
-  String get cloudVersion;
-
-  /// 开始同步按钮
-  ///
-  /// In zh, this message translates to:
-  /// **'开始同步'**
-  String get startSync;
 
   /// 存储设置页面标题
   ///
@@ -1532,12 +1394,6 @@ abstract class AppLocalizations {
   /// **'重置'**
   String get reset;
 
-  /// 工作区同步信息
-  ///
-  /// In zh, this message translates to:
-  /// **'工作区文件会自动同步到云端'**
-  String get workspaceFilesSyncToCloud;
-
   /// 文件数量
   ///
   /// In zh, this message translates to:
@@ -1585,12 +1441,6 @@ abstract class AppLocalizations {
   /// In zh, this message translates to:
   /// **'输入新的工作区文件夹名称：'**
   String get inputWorkspaceFolderName;
-
-  /// 名称更改后关于云同步的警告
-  ///
-  /// In zh, this message translates to:
-  /// **'注意：更改名称后需要重新配置云同步'**
-  String get warningChangeNameRequiresCloudSync;
 
   /// 名称不能为空错误
   ///
@@ -1681,12 +1531,6 @@ abstract class AppLocalizations {
   /// In zh, this message translates to:
   /// **'{chars} 字符 · {glyphs} 文字 · {words} 单词'**
   String wordCount(int chars, int glyphs, int words);
-
-  /// FTP 格式帮助文本
-  ///
-  /// In zh, this message translates to:
-  /// **'格式：ftp://主机:端口'**
-  String get ftpFormatHelper;
 
   /// 图标2选项
   ///

@@ -14,7 +14,6 @@ import '../../../widgets/app_surface.dart';
 import '../../../widgets/responsive_page_frame.dart';
 import '../../settings/appearance_categories_screen.dart';
 import '../../settings/editor_settings_screen.dart';
-import '../../settings/cloud_sync_screen.dart';
 import '../../settings/storage_settings_screen.dart';
 import '../../settings/about_screen.dart';
 
@@ -63,17 +62,6 @@ class SettingsTab extends StatelessWidget {
                     MaterialPageRoute(
                       builder: (_) => const EditorSettingsScreen(),
                     ),
-                  ),
-                ),
-
-                _buildSettingsItem(
-                  context,
-                  l10n: l10n,
-                  icon: Icons.cloud_sync,
-                  title: l10n.cloudSync,
-                  onTap: () => Navigator.push(
-                    context,
-                    MaterialPageRoute(builder: (_) => const CloudSyncScreen()),
                   ),
                 ),
 
